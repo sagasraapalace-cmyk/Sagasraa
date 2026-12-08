@@ -2,6 +2,7 @@ import React from "react";
 import { SiteHeader } from "@/components/public/SiteHeader";
 import { SiteFooter } from "@/components/public/SiteFooter";
 import { FloatingConcierge } from "@/components/public/FloatingConcierge";
+import { MobileQuickActionBar } from "@/components/public/MobileQuickActionBar";
 import { EditorialCurtain } from "@/components/public/EditorialCurtain";
 import { GoldCursorHalo } from "@/components/public/GoldCursorHalo";
 import { getSiteSettings } from "@/lib/data/site";
@@ -38,7 +39,9 @@ export default async function PublicLayout({
         {children}
       </main>
       <SiteFooter settings={settings} />
+      <div className="h-16 md:hidden" aria-hidden="true" />
       <FloatingConcierge whatsappUrl={whatsappUrl} />
+      <MobileQuickActionBar />
       <GoldCursorHalo />
     </div>
   );

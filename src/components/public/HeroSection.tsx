@@ -39,7 +39,7 @@ export function HeroSection({ content, media }: HeroSectionProps) {
   }
 
   return (
-    <section className="relative flex min-h-[86vh] flex-col justify-between overflow-hidden bg-[#161412] text-[#FDFBF7]">
+    <section className="relative flex min-h-[82vh] flex-col justify-between overflow-hidden bg-[#161412] text-[#FDFBF7]">
       {/* Full-bleed background photograph */}
       <div className="absolute inset-0">
         <img
@@ -126,15 +126,14 @@ export function HeroSection({ content, media }: HeroSectionProps) {
 
       {/* Liquid Glass Architectural Highlights Strip */}
       <div className="liquid-glass-dark relative z-10 border-x-0 border-b-0">
-        <div className="editorial-container grid grid-cols-2 divide-x divide-[#F7F3EA]/10 md:grid-cols-4">
+        <div className="editorial-container grid grid-cols-1 divide-y divide-[#F7F3EA]/10 sm:grid-cols-3 sm:divide-x sm:divide-y-0">
           {[
-            { label: "Accommodation", value: "10 Guest Rooms" },
-            { label: "Gatherings", value: "Grand Banquet Hall" },
-            { label: "Hospitality", value: "Private VIP Lounge" },
-            { label: "Concierge", value: "Direct WhatsApp Desk" },
+            { label: "Accommodation", value: "10 Private Rooms" },
+            { label: "Celebrations", value: "Grand Banquet Hall" },
+            { label: "Concierge", value: "Direct WhatsApp Concierge" },
           ].map((item) => (
-            <div key={item.label} className="px-4 py-5 first:pl-0 md:px-6">
-              <p className="font-sans text-[11px] uppercase tracking-[0.18em] text-[#E8C97A]/80">
+            <div key={item.label} className="px-0 py-4 sm:px-6 sm:py-5 sm:first:pl-0">
+              <p className="font-sans text-[10.5px] uppercase tracking-[0.2em] text-[#E8C97A]/85">
                 {item.label}
               </p>
               <p className="mt-1 font-display text-xl text-[#FDFBF7] md:text-2xl">

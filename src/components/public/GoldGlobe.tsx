@@ -390,10 +390,10 @@ class GoldPhysicsGlobe {
         float core = smoothstep(0.5, 0.1, dist);
         float glow = pow(core, 1.35);
 
-        vec3 deepBronze   = vec3(0.42, 0.28, 0.06);
-        vec3 richGold     = vec3(0.77, 0.58, 0.20);
-        vec3 brightGold   = vec3(0.90, 0.74, 0.34);
-        vec3 champagneHot = vec3(0.98, 0.87, 0.52);
+        vec3 deepBronze   = vec3(0.30, 0.19, 0.04);
+        vec3 richGold     = vec3(0.62, 0.45, 0.14);
+        vec3 brightGold   = vec3(0.74, 0.58, 0.24);
+        vec3 champagneHot = vec3(0.86, 0.72, 0.38);
 
         float ridgeFactor = clamp(vNoise * 0.7 + vFresnel * 0.85, 0.0, 1.0);
         vec3 col = mix(deepBronze, richGold, smoothstep(0.12, 0.62, ridgeFactor));
@@ -404,10 +404,10 @@ class GoldPhysicsGlobe {
 
         if (vSparkle > 0.5) {
           float tw = 0.65 + 0.35 * sin(uTime * 3.8 + vPhase * 7.0);
-          col = mix(col, vec3(0.96, 0.86, 0.54), 0.75 * tw);
+          col = mix(col, vec3(0.84, 0.71, 0.39), 0.75 * tw);
         }
 
-        float baseAlpha = mix(0.42, 0.96, clamp(vFresnel * 1.1 + vNoise * 0.32, 0.0, 1.0));
+        float baseAlpha = mix(0.50, 0.98, clamp(vFresnel * 1.1 + vNoise * 0.32, 0.0, 1.0));
         float alpha = clamp(baseAlpha + energyHeat * 0.65 + vSparkle * 0.45, 0.0, 1.0);
         alpha *= glow * mix(0.42, 1.0, vDepth);
 

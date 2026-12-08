@@ -26,41 +26,63 @@ export function RoomsPreviewSection({
       <div className="editorial-container">
         <div className="grid grid-cols-1 items-center gap-14 lg:grid-cols-12 lg:gap-16">
           <Reveal className="lg:col-span-5">
-            <figure className="space-y-4">
-              <div className="relative flex items-start gap-3">
-                <span className="writing-vertical hidden pt-16 font-sans text-[10.5px] uppercase tracking-[0.26em] text-[#A68232] sm:inline-block">
-                  N° 01 — Private Wing
-                </span>
-                <div className="relative flex-1">
-                  <div className="arch-frame frame-boiserie">
-                    <PropertyImage
-                      src={primaryMedia?.public_url ?? "/images/sagasraa/guest-rooms-corridor.webp"}
-                      alt={
-                        primaryMedia?.alt_text ??
-                        "Warmly lit interior corridor leading to the guest rooms at Sagasraa"
-                      }
-                      focalPoint={primaryMedia?.focal_point ?? "50% 50%"}
-                      aspectClass="aspect-[3/4]"
-                      className="arch-frame"
-                    />
-                  </div>
+            <div className="space-y-4">
+              <figure className="space-y-3">
+                <div className="relative flex items-start gap-3">
+                  <span className="writing-vertical hidden pt-16 font-sans text-[10.5px] uppercase tracking-[0.26em] text-[#A68232] sm:inline-block">
+                    N° 01 — Private Wing
+                  </span>
+                  <div className="relative flex-1">
+                    <div className="arch-frame frame-boiserie">
+                      <PropertyImage
+                        src={primaryMedia?.public_url ?? "/images/sagasraa/guest-rooms-corridor.webp"}
+                        alt={
+                          primaryMedia?.alt_text ??
+                          "Warmly lit interior corridor leading to the guest rooms at Sagasraa"
+                        }
+                        focalPoint={primaryMedia?.focal_point ?? "50% 50%"}
+                        aspectClass="aspect-[3/4]"
+                        className="arch-frame"
+                      />
+                    </div>
 
-                  {/* Overlapping Circular Medallion Inset */}
-                  <div className="hidden sm:block absolute -bottom-6 -right-6 z-10 h-32 w-32 md:h-40 md:w-40 rounded-full border border-[#C5A049]/60 bg-[#F9F6F0] p-1.5 shadow-[0_20px_45px_-14px_rgba(24,22,21,0.3)]">
-                    <PropertyImage
-                      src="/images/sagasraa/vip-lounge-seating.webp"
-                      alt="Warmly lit guest lounge seating at Sagasraa"
-                      aspectClass="aspect-square"
-                      className="rounded-full"
-                    />
+                    {/* Overlapping Circular Medallion Inset */}
+                    <div className="hidden sm:block absolute -bottom-6 -right-6 z-10 h-32 w-32 md:h-36 md:w-36 rounded-full border border-[#C5A049]/60 bg-[#F9F6F0] p-1.5 shadow-[0_20px_45px_-14px_rgba(24,22,21,0.3)]">
+                      <PropertyImage
+                        src="/images/sagasraa/vip-lounge-seating.webp"
+                        alt="Warmly lit guest lounge seating at Sagasraa"
+                        aspectClass="aspect-square"
+                        className="rounded-full"
+                      />
+                    </div>
                   </div>
                 </div>
+                <figcaption className="pt-2 font-display italic text-sm leading-relaxed text-[#595247]">
+                  {content.caption ??
+                    "Guest-room corridor (circulation context only). Bedroom interior photographs will be added once supplied by the property."}
+                </figcaption>
+              </figure>
+
+              {/* Compact 2-tile Bento Fact Strip */}
+              <div className="grid grid-cols-2 gap-3 pt-1">
+                <div className="rounded-xl border border-stone-300/70 bg-[#F4EFE4]/80 p-4">
+                  <p className="font-sans text-[10px] font-medium uppercase tracking-[0.22em] text-[#A68232]">
+                    Room Count
+                  </p>
+                  <p className="mt-1 font-display text-2xl text-[#181615]">
+                    {totalGuestRooms} Quiet Rooms
+                  </p>
+                </div>
+                <div className="rounded-xl border border-stone-300/70 bg-[#F4EFE4]/80 p-4">
+                  <p className="font-sans text-[10px] font-medium uppercase tracking-[0.22em] text-[#A68232]">
+                    Reservations
+                  </p>
+                  <p className="mt-1 font-display text-2xl text-[#181615]">
+                    Direct WhatsApp
+                  </p>
+                </div>
               </div>
-              <figcaption className="pt-2 font-display italic text-sm leading-relaxed text-[#595247]">
-                {content.caption ??
-                  "Guest-room corridor (circulation context only). Bedroom interior photographs will be added once supplied by the property."}
-              </figcaption>
-            </figure>
+            </div>
           </Reveal>
 
           <Reveal delayMs={120} className="space-y-7 lg:col-span-6 lg:col-start-7">

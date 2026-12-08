@@ -41,11 +41,11 @@ export function GalleryGrid({ assets }: { assets: MediaAsset[] }) {
 
   return (
     <div className="space-y-8">
-      {/* Category Filter Bar — hides empty categories automatically */}
+      {/* Category Filter Bar — pinned at top, hides empty categories automatically */}
       <div
         role="tablist"
         aria-label="Gallery categories"
-        className="flex flex-wrap items-center gap-2 border-b border-border pb-4"
+        className="sticky top-[72px] z-20 -mx-2 flex flex-wrap items-center gap-2 border-b border-border bg-[#F9F6F0]/95 px-2 py-3 backdrop-blur-md"
       >
         {availableCategories.map((category) => {
           const active = selectedCategory === category;

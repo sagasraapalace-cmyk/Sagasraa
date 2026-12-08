@@ -15,10 +15,10 @@ export function DualEnquiryCtaSection({
   totalGuestRooms,
 }: DualEnquiryCtaSectionProps) {
   return (
-    <section className="section-padding border-t border-stone-300/50 bg-[#F9F6F0]">
-      <div className="editorial-container space-y-12">
-        <div className="grid grid-cols-1 items-center gap-8 lg:grid-cols-12">
-          <Reveal className="max-w-2xl space-y-4 lg:col-span-7">
+    <section className="section-padding border-t border-stone-300/50 bg-[#F4EFE4]">
+      <div className="editorial-container space-y-14">
+        <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-12">
+          <Reveal className="max-w-2xl space-y-5 lg:col-span-6">
             <p className="eyebrow-luxury">Reservations &amp; Events</p>
             <h2
               className="font-display font-light leading-[1.06] tracking-[-0.02em] text-[#181615]"
@@ -31,21 +31,50 @@ export function DualEnquiryCtaSection({
                 {content.subheading}
               </p>
             )}
+            <div className="flex flex-wrap gap-2.5 pt-1">
+              {[
+                `${totalGuestRooms} Private Rooms`,
+                "Grand Banquet Hall",
+                "Direct WhatsApp Concierge",
+              ].map((tag) => (
+                <span
+                  key={tag}
+                  className="rounded-full border border-stone-300/80 bg-[#F9F6F0]/80 px-3.5 py-1.5 font-sans text-[10.5px] uppercase tracking-[0.18em] text-[#595247]"
+                >
+                  {tag}
+                </span>
+              ))}
+            </div>
           </Reveal>
 
-          <Reveal delayMs={120} className="lg:col-span-5">
-            <GoldGlobeClient />
+          <Reveal delayMs={120} className="lg:col-span-6">
+            <div className="relative overflow-hidden rounded-2xl border border-stone-300/70 bg-[#F9F6F0]/85 p-4 shadow-[0_24px_60px_-28px_rgba(24,22,21,0.14)] sm:p-6">
+              <div className="mb-2 flex items-center justify-between border-b border-stone-300/50 pb-3">
+                <span className="font-sans text-[10px] font-medium uppercase tracking-[0.24em] text-[#A68232]">
+                  Sagasraa · Hospitality Sphere
+                </span>
+                <span className="font-sans text-[10px] uppercase tracking-[0.2em] text-[#595247]/80">
+                  Drag to rotate · Click to pulse
+                </span>
+              </div>
+              <GoldGlobeClient />
+            </div>
           </Reveal>
         </div>
 
-        <div className="grid grid-cols-1 divide-y divide-stone-300/60 border-y border-stone-300/60 md:grid-cols-2 md:divide-x md:divide-y-0">
+        <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:gap-8">
           {/* 01 / STAY */}
           <Reveal>
-            <div className="flex h-full flex-col justify-between space-y-8 py-12 md:pr-12 lg:pr-16">
+            <div className="flex h-full flex-col justify-between space-y-8 rounded-2xl border border-stone-300/70 bg-[#F9F6F0] p-8 shadow-[0_14px_40px_-24px_rgba(24,22,21,0.12)] transition-all duration-300 hover:-translate-y-0.5 hover:border-[#C5A049]/60 hover:shadow-[0_24px_50px_-24px_rgba(24,22,21,0.18)] lg:p-10">
               <div className="space-y-4">
-                <p className="font-sans text-[11px] font-medium uppercase tracking-[0.25em] text-[#A68232]">
-                  01 / Stay
-                </p>
+                <div className="flex items-center justify-between border-b border-stone-300/50 pb-4">
+                  <p className="font-sans text-[11px] font-medium uppercase tracking-[0.25em] text-[#A68232]">
+                    01 / Stay
+                  </p>
+                  <span className="font-sans text-[10.5px] uppercase tracking-[0.18em] text-[#595247]">
+                    1–{totalGuestRooms} Rooms
+                  </span>
+                </div>
                 <h3 className="font-display text-3xl font-light tracking-[-0.02em] text-[#181615] md:text-4xl">
                   Room reservation enquiry
                 </h3>
@@ -55,7 +84,7 @@ export function DualEnquiryCtaSection({
                   confirm current availability and applicable rates.
                 </p>
               </div>
-              <div>
+              <div className="pt-2">
                 <Link
                   href={content.primaryCtaHref ?? "/rooms#enquiry"}
                   className="btn-luxury group"
@@ -73,11 +102,16 @@ export function DualEnquiryCtaSection({
 
           {/* 02 / CELEBRATE */}
           <Reveal delayMs={120}>
-            <div className="flex h-full flex-col justify-between space-y-8 py-12 md:pl-12 lg:pl-16">
+            <div className="flex h-full flex-col justify-between space-y-8 rounded-2xl border border-stone-300/70 bg-[#F9F6F0] p-8 shadow-[0_14px_40px_-24px_rgba(24,22,21,0.12)] transition-all duration-300 hover:-translate-y-0.5 hover:border-[#C5A049]/60 hover:shadow-[0_24px_50px_-24px_rgba(24,22,21,0.18)] lg:p-10">
               <div className="space-y-4">
-                <p className="font-sans text-[11px] font-medium uppercase tracking-[0.25em] text-[#A68232]">
-                  02 / Celebrate
-                </p>
+                <div className="flex items-center justify-between border-b border-stone-300/50 pb-4">
+                  <p className="font-sans text-[11px] font-medium uppercase tracking-[0.25em] text-[#A68232]">
+                    02 / Celebrate
+                  </p>
+                  <span className="font-sans text-[10.5px] uppercase tracking-[0.18em] text-[#595247]">
+                    Private Events
+                  </span>
+                </div>
                 <h3 className="font-display text-3xl font-light tracking-[-0.02em] text-[#181615] md:text-4xl">
                   Banquet hall event enquiry
                 </h3>
@@ -86,7 +120,7 @@ export function DualEnquiryCtaSection({
                   availability, hall details, and next steps directly from the Sagasraa team.
                 </p>
               </div>
-              <div>
+              <div className="pt-2">
                 <Link
                   href={content.secondaryCtaHref ?? "/banquet#enquiry"}
                   className="btn-luxury group"
