@@ -111,3 +111,4 @@ Do not guess these values — confirm and enter them in `/admin`:
 8. Official scalable SVG or transparent PNG brand logo (if different from wordmark)
 9. Official social profile links and legal/cancellation policies (if applicable)
 10. First administrator email provisioned in Supabase Auth
+
