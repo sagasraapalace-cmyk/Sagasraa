@@ -5,6 +5,11 @@
 @tailwind utilities;
 
 @layer base {
+  :root {
+    --font-display: "Playfair Display";
+    --font-sans-ui: "Inter";
+  }
+
   html {
     background-color: var(--bg);
     color: var(--ink);
