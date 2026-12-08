@@ -64,8 +64,8 @@ export function EditorialIntroSection({
                 <div className="relative flex items-start gap-4">
                   <div className="arch-frame frame-boiserie flex-1">
                     <PropertyImage
-                      src={primaryMedia?.public_url ?? "/images/sagasraa/exterior-entrance-angled.webp"}
-                      alt={primaryMedia?.alt_text ?? "Angled night exterior view of Sagasraa entrance"}
+                      src={primaryMedia?.public_url ?? "/images/sagasraa/exterior-facade-front-night.jpg"}
+                      alt={primaryMedia?.alt_text ?? "Front night view of the illuminated Sagasraa exterior facade and entrance"}
                       focalPoint={primaryMedia?.focal_point ?? "50% 45%"}
                       aspectClass="aspect-[3/4]"
                       className="arch-frame"

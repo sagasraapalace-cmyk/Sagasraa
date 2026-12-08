@@ -48,17 +48,7 @@ export function DualEnquiryCtaSection({
           </Reveal>
 
           <Reveal delayMs={120} className="lg:col-span-6">
-            <div className="relative overflow-hidden rounded-2xl border border-stone-300/70 bg-[#F9F6F0]/85 p-4 shadow-[0_24px_60px_-28px_rgba(24,22,21,0.14)] sm:p-6">
-              <div className="mb-2 flex items-center justify-between border-b border-stone-300/50 pb-3">
-                <span className="font-sans text-[10px] font-medium uppercase tracking-[0.24em] text-[#A68232]">
-                  Sagasraa · Hospitality Sphere
-                </span>
-                <span className="font-sans text-[10px] uppercase tracking-[0.2em] text-[#595247]/80">
-                  Drag to rotate · Click to pulse
-                </span>
-              </div>
-              <GoldGlobeClient />
-            </div>
+            <GoldGlobeClient />
           </Reveal>
         </div>
 
